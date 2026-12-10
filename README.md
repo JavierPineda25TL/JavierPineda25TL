@@ -65,13 +65,5 @@ Aplicación web para **entender la factura de energía** de un hogar en Colombia
 
 **Tecnologías:** React 19 · Vite · Vitest (110 pruebas) · JavaScript · CSS responsive
 
-## 📊 Estadísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JavierPineda25TL&show_icons=true&theme=tokyonight&locale=es" alt="Estadísticas de GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JavierPineda25TL&layout=compact&theme=tokyonight&locale=es" alt="Lenguajes más usados"/>
-</p>
-
----
 
 <p align="center">⚡ <i>"Llevando la tecnología del papel a la práctica"</i> ⚡</p>
