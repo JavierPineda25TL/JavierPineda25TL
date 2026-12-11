@@ -43,7 +43,7 @@
 
 ## 📂 Proyectos destacados
 
-### 🌦️ [Optimización del sistema de monitoreo climatológico](https://github.com/JavierPineda25TL/REPO) · *Proyecto de grado*
+### 🌦️ [Optimización del sistema de monitoreo climatológico](https://github.com/JavierPineda25TL/monitoreo-climatologico-esp32) · *Proyecto de grado*
 
 Optimización del sistema de monitoreo del **Laboratorio de Energías Renovables de la Universidad Popular del Cesar**.
 - Reemplazo del módulo GSM por un **ESP32 WT32-ETH01** con conexión Ethernet directa, eliminando la dependencia de la red móvil
