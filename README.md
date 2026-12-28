@@ -16,6 +16,30 @@
 
 ---
 
+<h2 align="center">⚡ Prueba EnerHogar: entiende tu factura de energía</h2>
+
+<p align="center">
+  Página gratuita para hogares en Colombia. Se abre en el navegador, sin instalar nada.
+</p>
+
+<p align="center">
+  <a href="https://javierpineda25tl.github.io/enerhogar/">
+    <img src="https://img.shields.io/badge/Abrir_EnerHogar-0B7A4B?style=for-the-badge" alt="Abrir EnerHogar" height="40"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://javierpineda25tl.github.io/enerhogar/">
+    <img src="assets/enerhogar.png" alt="EnerHogar: guía con un recibo de ejemplo para encontrar cada valor" width="720"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://javierpineda25tl.github.io/enerhogar/">javierpineda25tl.github.io/enerhogar</a>
+</p>
+
+---
+
 ## 🚀 Sobre mí
 
 - 🎓 Ingeniero Electrónico y Especialista en Energías Renovables (Universidad Popular del Cesar)
@@ -55,7 +79,7 @@ Optimización del sistema de monitoreo del **Laboratorio de Energías Renovables
 
 ### ⚡ [EnerHogar](https://github.com/JavierPineda25TL/enerhogar)
 
-Aplicación web para **entender la factura de energía** de un hogar en Colombia y **seguir su consumo** mes a mes.
+Aplicación web para **entender la factura de energía** de un hogar en Colombia y **seguir su consumo** mes a mes. **[Abrir la página](https://javierpineda25tl.github.io/enerhogar/)**
 
 - 🧾 Desglosa el recibo: energía, subsidios o contribución por estrato y consumo de subsistencia.
 - 📈 Analiza 12 periodos de historial en kWh/día, con línea base, límites de control y detección de cambios.
